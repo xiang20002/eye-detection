@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AI Tools
+.specstory/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output (根据需要保留或移除)
+# output/

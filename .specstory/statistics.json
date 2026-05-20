@@ -1,0 +1,202 @@
+{
+  "sessions": {
+    "04b91f23-5906-40ee-bea4-d0be59fac426": {
+      "user_message_count": 0,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-04-03T00:33:42+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 162,
+      "provider": "copilotide",
+      "last_updated": "2026-04-02T16:33:48Z"
+    },
+    "0d122d4a-f760-4fa6-bafd-c4ad30edb995": {
+      "user_message_count": 0,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-04-03T13:24:43+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 162,
+      "provider": "copilotide",
+      "last_updated": "2026-04-03T05:25:25Z"
+    },
+    "0daaaf99-a904-4bc4-976f-2a916e24390d": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-04-03T05:47:36.870Z",
+      "end_timestamp": "2026-04-03T05:47:36.921Z",
+      "markdown_size_bytes": 425,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "18e0b966-5855-4047-8bdf-e8ea96f415dd": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-27T15:25:05+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 329,
+      "provider": "copilotide",
+      "last_updated": "2026-03-27T07:26:05Z"
+    },
+    "1fe6b192-384d-4afc-892b-26a19f4662c4": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-20T07:28:24.313Z",
+      "end_timestamp": "2026-03-20T07:28:26.448Z",
+      "markdown_size_bytes": 704,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "257b8d56-1d94-4215-977d-fe85dd761ad4": {
+      "user_message_count": 7,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-04-02T16:23:54.633Z",
+      "end_timestamp": "2026-04-02T16:23:54.633Z",
+      "markdown_size_bytes": 944,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "32dace58-5035-4d3a-9905-accdc9be4ed5": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-27T05:30:18.367Z",
+      "end_timestamp": "2026-03-27T05:30:18.414Z",
+      "markdown_size_bytes": 742,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "3fb385b5-9293-4837-b6f8-c6ac16cac3f5": {
+      "user_message_count": 0,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-03-27T14:11:15+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 162,
+      "provider": "copilotide",
+      "last_updated": "2026-03-27T06:11:19Z"
+    },
+    "41d95e98-1170-4ba3-8b34-108e6c45c79b": {
+      "user_message_count": 2,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-13T19:32:49+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 432,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "5c788393-208d-4701-8361-389becf850d2": {
+      "user_message_count": 0,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-05-16T16:22:48+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 171,
+      "provider": "copilotide",
+      "last_updated": "2026-05-16T08:23:17Z"
+    },
+    "852ad67c-93a1-4844-bedf-b82feb8c62ec": {
+      "user_message_count": 3,
+      "agent_message_count": 3,
+      "start_timestamp": "2026-04-03T05:25:59.002Z",
+      "end_timestamp": "2026-04-03T05:25:59.002Z",
+      "markdown_size_bytes": 18221,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "9518c740-8b34-4fe1-aab5-a737a283f4a7": {
+      "user_message_count": 4,
+      "agent_message_count": 3,
+      "start_timestamp": "2026-03-25T22:48:39+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 1380,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "a2786827-186f-4def-8a65-a7bafa602fed": {
+      "user_message_count": 2,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-14T16:46:52+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 599,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "cec05d1d-4eda-464c-b8b8-ee10972b7b03": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-04-02T16:31:03.981Z",
+      "end_timestamp": "2026-04-02T16:31:07.771Z",
+      "markdown_size_bytes": 309,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "cfab4ed7-b0fe-4387-bbb4-80ec6e37c490": {
+      "user_message_count": 4,
+      "agent_message_count": 20,
+      "start_timestamp": "2026-03-20T07:29:15.423Z",
+      "end_timestamp": "2026-03-20T07:42:12.221Z",
+      "markdown_size_bytes": 80460,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "d46046c9-8ba8-448b-b1fb-a94c5478a474": {
+      "user_message_count": 3,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-04-02T00:01:08+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 1312,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "e092acb3-d215-4ec2-b2af-5d0a13f59b90": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-27T13:30:49+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 1314,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "e09787e3-4524-41bc-bd4c-9eaf48afff59": {
+      "user_message_count": 2,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-25T20:56:35+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 551,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "e58d81ed-706d-4cd5-bb76-fe5639239100": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-20T14:36:23+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 1509,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "ed487ba7-304f-4e44-b9b7-46fc6185c081": {
+      "user_message_count": 9,
+      "agent_message_count": 13,
+      "start_timestamp": "2026-04-03T15:46:24+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 6655,
+      "provider": "copilotide",
+      "last_updated": "2026-05-20T17:35:18Z"
+    },
+    "ef4e6eee-30ee-4df3-b4d8-e0c01f4567b0": {
+      "user_message_count": 1,
+      "agent_message_count": 1,
+      "start_timestamp": "2026-03-27T05:29:59.276Z",
+      "end_timestamp": "2026-03-27T05:29:59.321Z",
+      "markdown_size_bytes": 752,
+      "provider": "claude-code",
+      "last_updated": "2026-04-03T06:38:03Z"
+    },
+    "ff1cedb5-a505-4027-b78c-6c9be4916582": {
+      "user_message_count": 0,
+      "agent_message_count": 0,
+      "start_timestamp": "2026-04-03T14:29:13+08:00",
+      "end_timestamp": "1970-01-01T08:00:00+08:00",
+      "markdown_size_bytes": 162,
+      "provider": "copilotide",
+      "last_updated": "2026-04-03T06:29:16Z"
+    }
+  }
+}
